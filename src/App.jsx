@@ -1,5 +1,6 @@
 import './App.css'
 import Header from './Component/Header'
+import Others from './Component/Others'
 import PodCast from './Component/PodCast'
 import Share from './Component/Share'
 import Text from './Component/Text'
@@ -14,6 +15,7 @@ function App() {
      <PodCast />
      <Videos/>
      <Share/>
+     <Others/>
     </>
   )
 }

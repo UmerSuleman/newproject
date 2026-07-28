@@ -1,3 +1,4 @@
+import podCast from '../assets/podCast.webp'
 import concentrated from '../assets/concentrated-young-african-american.webp'
 const Others = () => {
     return (
@@ -21,6 +22,7 @@ const Others = () => {
             </div>
             <div>
                 <img src={concentrated} alt="" className='rounded-full w-64 h-96 ' />
+                <img src={podCast} alt="" className='w-24 h-24 rounded-lg relative bottom-28'/>
             </div>
         </div>
     )

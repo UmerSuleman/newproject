@@ -1,4 +1,5 @@
 import './App.css'
+import Form from './Component/Form'
 import Header from './Component/Header'
 import Others from './Component/Others'
 import PodCast from './Component/PodCast'
@@ -16,6 +17,7 @@ function App() {
      <Videos/>
      <Share/>
      <Others/>
+     <Form/>
     </>
   )
 }

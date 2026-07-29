@@ -6,6 +6,7 @@ import PodCast from './Component/PodCast'
 import Share from './Component/Share'
 import Text from './Component/Text'
 import Videos from './Component/Videos'
+import Footer from './Component/Footer'
 function App() {
 
 
@@ -18,6 +19,7 @@ function App() {
      <Share/>
      <Others/>
      <Form/>
+     <Footer/>
     </>
   )
 }

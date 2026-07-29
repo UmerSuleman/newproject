@@ -7,6 +7,7 @@ import Share from './Component/Share'
 import Text from './Component/Text'
 import Videos from './Component/Videos'
 import Footer from './Component/Footer'
+import Rights from './Component/Rights'
 function App() {
 
 
@@ -20,6 +21,7 @@ function App() {
      <Others/>
      <Form/>
      <Footer/>
+     <Rights/>
     </>
   )
 }

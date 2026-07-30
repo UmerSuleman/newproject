@@ -21,7 +21,9 @@ const Others = () => {
             <button className="bg-green-700 w-36 mt-2.5 text-white py-2 rounded-full">Start Listening</button>
             </div>
             <div>
-                <img src={concentrated} alt="" className='rounded-full w-64 h-96 ' />
+                <div className=''>
+                <img src={concentrated} alt="" className=''/>
+                </div>
                 <img src={podCast} alt="" className='w-24 h-24 rounded-lg relative bottom-28'/>
             </div>
         </div>

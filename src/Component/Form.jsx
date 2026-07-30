@@ -1,7 +1,7 @@
 
 const Form = () => {
   return (
-    <div className="max-w-full height-full mx-auto bg-blue-500 px-4 py-2 flex justify-between">
+    <div className="max-w-full h-full mx-auto bg-blue-500 px-4 py-2 flex justify-between">
       <div className="flex flex-col justify-center items-center bg-purple-900 w-full h-full pt-14 rounded-xl">
         <h2 className="text-white">New Episodes will <span className="text-green-500">always</span> updated regularly</h2>
         <p className="text-white">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sapiente delectus architecto ullam earum</p>

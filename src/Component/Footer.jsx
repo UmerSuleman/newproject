@@ -2,10 +2,10 @@
 import Logo from "./Logo"
 const Footer = () => {
   return (
-    <div className="max-w-full height-full bg-blue-500  px-4 py-2 grid grid-cols-5 grid-rows-2 justify-between">
+    <div className="max-w-full h-80 bg-blue-500 px-4 pt-2 grid grid-cols-5 grid-rows-2 justify-between">
         <div className="flex flex-col mt-32 ml-20">
       <Logo/>
-      <p className="text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia nemo, veritatis</p>      
+      <p className="text-white mt-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia nemo, veritatis</p>      
         </div>
         <div className="flex flex-col mt-32 ml-20 text-white text-base/7">
             <h2 className="text-2xl font-semibold ">Enterprise</h2>
@@ -33,7 +33,7 @@ const Footer = () => {
                 <li><a href="">FAQ</a></li>
             </ul>
         </div>
-        <div className="flex flex-col mt-32 ml-20 text-white text-base/7">
+        <div className="flex flex-col mt-32 text-white text-base/7">
             <h2 className="text-2xl font-semibold ">Enterprise</h2>
             <ul>
                 <li><a href="">About Us</a></li>

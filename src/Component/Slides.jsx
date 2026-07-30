@@ -1,28 +1,70 @@
+import { FaPlayCircle } from 'react-icons/fa'
 import sidebiew from '../assets/sidebiew.webp'
 import podCast from '../assets/podCast.webp'
-import { FaPlayCircle } from "react-icons/fa";
-
 const Slides = () => {
-  const images = [
-    { id: 1, image: sidebiew, text: 'How to hack a website with Html in a simple way', time: '24min' },
-    { id: 2, image: podCast, text: '5 principals you must know for writing clear code', time: '24min'},
-    { id: 3, image: sidebiew, text: 'Make you website request more secure than you could think', time: '24min'},
-    { id: 4, image: sidebiew, text: 'How to get started with desktop development', time: '24min'},
-  ]
-
   return (
-    <div className="bg-blue-500 max-h-full max-w-full flex  justify-between gap-4 p-4">
-      {images.map((dynamic) => (
-        <div key={dynamic.id} className="p-3 rounded-md shadow-sm cursor-pointer">
-          <img src={dynamic.image} className="w-full h-full rounded-md object-cover"/>
-          <p className='text-white relative bottom-20 left-2'>{dynamic.text}</p>
-          <div className='text-green-500 relative bottom-20 left-4 border border-white py-1 pl-2.5 rounded-full w-48 flex gap-3'>
-            <FaPlayCircle />
+  <div className='flex'>
+    <div className='w-96 h-96 ml-5'>
+      <div>
+        <p className='bg-green-500 w-20 relative left-56 top-8 text-center text-white rounded-full'>23min</p>
+        <div>
+          <img src={sidebiew} alt="" className='w-80 h-72 rounded-lg'/>
+          <div className='text-white w-96 h-20 relative bottom-20 rounded-lg'>
+            <p className='w-80 h-28 relative bottom-5'>How to hack a website with Html in a simple way</p>
+          </div>
+          <div className='text-white bg-green-500 relative  border border-white py-1 pl-2.5 rounded-full w-48 flex gap-3 bottom-32 ml'>
+            <FaPlayCircle  className='relative'/>
             <p>Play now</p>
           </div>
         </div>
-      ))}
+      </div>
     </div>
+    <div className='w-96 h-96'>
+      <div>
+        <p className='bg-green-500 w-20 relative left-56 top-8 text-center text-white rounded-full'>1h:23min</p>
+        <div>
+          <img src={podCast} alt="" className='w-80 h-72 rounded-lg'/>
+          <div className='text-white w-96 h-20 relative bottom-20 rounded-lg'>
+            <p className='w-80 h-28 relative bottom-5'>5 principals you must know for writing clear code</p>
+          </div>
+          <div className='text-white bg-green-500 relative  border border-white py-1 pl-2.5 rounded-full w-48 flex gap-3 bottom-32 ml'>
+            <FaPlayCircle  className='relative'/>
+            <p>Play now</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div className='w-96 h-96'>
+      <div>
+        <p className='bg-green-500 w-20 relative left-56 top-8 text-center text-white rounded-full'>23min</p>
+        <div>
+          <img src={sidebiew} alt="" className='w-80 h-72 rounded-lg'/>
+          <div className='text-white w-96 h-20 relative bottom-20 rounded-lg'>
+            <p className='w-80 h-28 relative bottom-5'>Make you website request more secure than you could think</p>
+          </div>
+          <div className='text-white bg-green-500 relative  border border-white py-1 pl-2.5 rounded-full w-48 flex gap-3 bottom-32 ml'>
+            <FaPlayCircle  className='relative'/>
+            <p>Play now</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div className='w-96 h-96'>
+      <div>
+        <p className='bg-green-500 w-20 relative left-56 top-8 text-center text-white rounded-full'>23min</p>
+        <div>
+          <img src={sidebiew} alt="" className='w-80 h-72 rounded-lg'/>
+          <div className='text-white w-96 h-20 relative bottom-20 rounded-lg'>
+            <p className='w-80 h-28 relative bottom-5'>How to get started with desktop development</p>
+          </div>
+          <div className='text-white bg-green-500 relative  border border-white py-1 pl-2.5 rounded-full w-48 flex gap-3 bottom-32 ml'>
+            <FaPlayCircle  className='relative'/>
+            <p>Play now</p>
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
   )
 }
 

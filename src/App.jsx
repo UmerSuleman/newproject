@@ -12,39 +12,27 @@ import Footer from './Component/Footer'
 import Rights from './Component/Rights'
 import Signup from './Component/Signup'
 
-const Home = () => (
-  <>
-    <Header />
-    <Text />
-    <PodCast />
-    <Videos />
-    <Share />
-    <Others />
-    <Form />
-    <Footer />
-    <Rights />
-  </>
-)
+
 
   
 
 function App() {
   return (
+    <>
     <Routes>
-      <Route path="/" element={<Home />} />
+      <Route path="/signin" element={<Signin />} />
       <Route path="/signup" element={<Signup />} />
-      <Route
-        path="/signin"
-        element={
-          <>
-            <Header />
-            <Signin />
-            <Footer />
-            <Rights />
-          </>
-        }
-      />
     </Routes>
+    <Header/>
+    <Text/>
+    <Videos/>
+    <PodCast/>
+    <Share/>
+    <Others/>
+    <Form/>
+    <Footer/>
+    <Rights/>
+    </>
   )
 }
 

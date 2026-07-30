@@ -10,6 +10,7 @@ import Text from './Component/Text'
 import Videos from './Component/Videos'
 import Footer from './Component/Footer'
 import Rights from './Component/Rights'
+import Signup from './Component/Signup'
 
 const Home = () => (
   <>
@@ -25,10 +26,13 @@ const Home = () => (
   </>
 )
 
+  
+
 function App() {
   return (
     <Routes>
       <Route path="/" element={<Home />} />
+      <Route path="/signup" element={<Signup />} />
       <Route
         path="/signin"
         element={

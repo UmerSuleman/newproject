@@ -9,9 +9,12 @@ const Buttons = () => {
       >
         Sign in
       </Link>
-      <button type="button" className="bg-green-500 px-12 py-4 rounded-full text-white font-semibold">
-        Join US
-      </button>
+      <Link
+        to="/signup"
+        className="bg-green-900 px-12 py-4 rounded-full text-white font-semibold inline-block text-center"
+      >
+        Sign up
+      </Link>
     </div>
   )
 }

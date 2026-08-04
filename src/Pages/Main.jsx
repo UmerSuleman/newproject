@@ -10,6 +10,7 @@ const Routers = () => {
   return (
 
           <>
+          <div className="bg-[#111827]">
             <Text />
             <PodCast/>
             <Videos/>
@@ -18,6 +19,7 @@ const Routers = () => {
             <Form />
             <Footer />
             <Rights />
+          </div>
           </>
   )
 }

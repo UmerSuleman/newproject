@@ -1,70 +1,61 @@
-import { FaPlayCircle } from 'react-icons/fa'
 import sidebiew from '../assets/sidebiew.webp'
 import podCast from '../assets/podCast.webp'
+import { FaCirclePlay } from 'react-icons/fa6'
 const Slides = () => {
+  const images = [
+    {
+      id: 1,
+      image: sidebiew,
+      flag:'10 min',
+      description: 'How to hack a website with Html in a simple way',
+    },
+    {
+      id: 2,
+      image: podCast,
+      flag:'15 min',
+      description: '5 principals you must know for writing clear code',
+    },
+    {
+      id: 3,
+      image: sidebiew,
+      flag:'20 min',
+      description: 'Make you website request more secure than you could think',
+    },
+    {
+      id: 4,
+      image: sidebiew,
+      flag:'25 min',
+      description: 'How to get started with desktop development',
+    }
+  ]
   return (
-  <div className='flex w-full h-full justify-center overflow-hidden'>
-    <div className='h-full w-full'>
-      <div className='ml-16'>
-        <p className='bg-green-500 w-20 relative left-56 top-8 text-center text-white rounded-full'>23min</p>
-        <div>
-          <img src={sidebiew} alt="" className='w-80 h-52 rounded-lg'/>
-          <div className='text-white w-96 h-20 relative bottom-20 rounded-lg'>
-            <p className='w-80 h-52 text-clip relative bottom-5'>How to hack a website with Html in a simple way</p>
+    <div className='flex w-full h-full justify-center gap-4 overflow-hidden'>
+      {
+        images.map((item) => (
+          // <div key={item.id} className=''>
+          //   <div className='h-52'>
+          //   <img src={item.image} alt="Item" className='w-full aspect-square object-cover rounded-2xl' />
+          //   </div>
+          //   </div>
+          <div key={item.id} className='flex flex-col h-64 w-80 overflow-hidden rounded-lg relative'>
+            <div>
+              <p className='bg-[#00D8A5] text-white px-2 py-1 rounded-full absolute top-2 right-2'>{item.flag}</p>
+            </div>
+            <img src={item.image} className='w-full aspect-square object-cover rounded-2xl' />
+            <div className='text-white relative bottom-34 bg-white/5 backdrop-blur-sm px-2 py-2'>
+              <p className='pl-1.5'>{item.description}</p>
+              <div className='flex items-center gap-2 mt-2 ml-1 border border-white/10 w-fit rounded-full px-1'>
+ <FaCirclePlay className='bg-[#00D8A5] text-white rounded-full w-4 h-4 items-center' />
+              <p className='text-white '>Play Now</p>
+              </div>
+            </div>
+            {/* <div className='w-36 h-10 border border-white/10 relative bottom-16 left-2 px-4 flex rounded-full'>
+             
+            </div> */}
           </div>
-          <div className='text-white bg-green-500 relative  border border-white py-1 pl-2.5 rounded-full w-48 flex gap-3 bottom-32 ml'>
-            <FaPlayCircle  className='relative'/>
-            <p>Play now</p>
-          </div>
-        </div>
-      </div>
+        ))
+      }
     </div>
-    <div className='w-full h-full'>
-      <div>
-        <p className='bg-green-500 w-20 relative left-56 top-8 text-center text-white rounded-full'>1h:23min</p>
-        <div>
-          <img src={podCast} alt="" className='w-80 h-52 rounded-lg'/>
-          <div className='text-white w-96 h-20 relative bottom-20 rounded-lg'>
-            <p className='w-80 h-52 text-clip relative bottom-5'>5 principals you must know for writing clear code</p>
-          </div>
-          <div className='text-white bg-green-500 relative  border border-white py-1 pl-2.5 rounded-full w-48 flex gap-3 bottom-32 ml'>
-            <FaPlayCircle  className='relative'/>
-            <p>Play now</p>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div className='w-full h-full'>
-      <div>
-        <p className='bg-green-500 w-20 relative left-56 top-8 text-center text-white rounded-full'>23min</p>
-        <div>
-          <img src={sidebiew} alt="" className='w-80 h-52 rounded-lg'/>
-          <div className='text-white w-96 h-20 relative bottom-20 rounded-lg'>
-            <p className='w-80 h-52 text-clip relative bottom-5'>Make you website request more secure than you could think</p>
-          </div>
-          <div className='text-white bg-green-500 relative  border border-white py-1 pl-2.5 rounded-full w-48 flex gap-3 bottom-32 ml'>
-            <FaPlayCircle  className='relative'/>
-            <p>Play now</p>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div className='w-full h-full'>
-      <div>
-        <p className='bg-green-500 w-20 relative left-56 top-8 text-center text-white rounded-full'>23min</p>
-        <div>
-          <img src={sidebiew} alt="" className='w-80 h-52 rounded-lg'/>
-          <div className='text-white w-96 h-20 relative bottom-20 rounded-lg'>
-            <p className='w-80 h-52 text-clip relative bottom-5'>How to get started with desktop development</p>
-          </div>
-          <div className='text-white bg-green-500 relative  border border-white py-1 pl-2.5 rounded-full w-48 flex gap-3 bottom-32 ml'>
-            <FaPlayCircle  className='relative'/>
-            <p>Play now</p>
-          </div>
-        </div>
-      </div>
-    </div>
-</div>
   )
 }
 

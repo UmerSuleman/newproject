@@ -3,10 +3,12 @@ import Logo from "./Logo"
 import Buttons from './Buttons'
 const Header = () => {
   return (
-    <div className="max-w-full height-full mx-auto bg-blue-500 px-4 py-2 flex justify-between">
+    <div className="h-full mx-auto bg-[#111827] px-4 py-6 backdrop-blur-sm">
+      <div className="max-w-7xl mx-auto flex justify-between items-center">
       <Logo/>
       <Links/>
       <Buttons/>
+      </div>
     </div>
   )
 }

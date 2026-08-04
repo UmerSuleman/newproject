@@ -1,7 +1,7 @@
 import { useState } from "react"
-import { FaPauseCircle, FaPlayCircle } from "react-icons/fa"
 import podCast from '../assets/podCast.webp'
 import { Link } from "react-router-dom"
+import { IoPauseCircleOutline, IoPlayCircleOutline } from "react-icons/io5"
 
 const Text = () => {
   const [isPlaying, setIsPlaying] = useState(false)
@@ -11,35 +11,45 @@ const Text = () => {
   }
 
   return (
-    <div className="bg-blue-500 max-h-96 max-w-full px-8 text-base/7">
-      <p className="text-green-500 font-semibold">New season available</p>
-      <div className="flex flex-col h-full w-full">
-        <div className="h-full w-full">
-          <h1 className="text-white font-bold h-full">Find and listen to your favorite <span className="text-green-500">PodCast</span> on the internet</h1>
-          <p className="text-gray-600 w-xl">Lorem ipsum dolor sit amet consectetur adipisicing elit. Him, blessed all itself great nor as for do not know to be flees present here great we can follow him.</p>
-          <div className="flex items-center gap-4 mt-4">
-            <Link to="/signup" className="bg-green-500 px-12 py-4 rounded-full text-white font-semibold inline-block text-center">Join Us</Link>
-            <div className="flex flex-r items-center gap-2">
-              {isPlaying ? (
-                <FaPauseCircle className="text-2xl text-green-500 cursor-pointer" onClick={togglePlaying} />
-              ) : (
-                <FaPlayCircle className="text-2xl text-green-500 cursor-pointer" onClick={togglePlaying} />
-              )}
-              <p className="text-green-500 font-semibold">Listening Episode</p>
+    <div className=" backdrop-blur-sm bg-white/5">
+      <div className="max-w-7xl mx-auto">
+        <div className="flex justify-start items-center h-full  py-8">
+          <div className="">
+            <div className="flex flex-col gap-8">
+              <p className="text-[#00D8A5] font-semibold">New season available</p>
+              <h1 className="text-white font-bold text-6xl">Find and listen to<br /> your favorite<br /> <span className="text-[#00D8A5]">PodCast</span> on the <br />internet</h1>
+              <p className="text-gray-300 w-xl">Lorem ipsum dolor sit amet consectetur adipisicing elit. Him, blessed all itself great nor as for do not know to be flees present here great we can follow him.</p>
+            </div>
+            <div className="flex items-center gap-8 mt-8">
+              <Link to="/signup" className="bg-[#00D8A5] px-6 py-3 rounded-full text-white font-semibold inline-block text-center">Join Us</Link>
+              <div className="flex flex-r items-center gap-2">
+                {isPlaying ? (
+                  <IoPlayCircleOutline className="text-2xl text-[#00D8A5] cursor-pointer" onClick={togglePlaying} />
+                ) : (
+                  <IoPauseCircleOutline className="text-2xl text-[#00D8A5] cursor-pointer" onClick={togglePlaying} />
+                )}
+                <p className="text-[#00D8A5] font-semibold">Listening Episode</p>
+              </div>
+            </div>
+            <div className="flex my-8">
+              <div className="flex items-center">
+              <img src={podCast} alt="" className="relative h-8 w-8 rounded-full border border-gray-100 object-cover" />
+              <img src={podCast} alt="" className="relative -left-2 h-8 w-8 border border-gray-100 rounded-full object-cover z-10" />
+              <img src={podCast} alt="" className="relative -left-4 h-8 w-8 border border-gray-100 rounded-full object-cover z-10" />
+              <img src={podCast} alt="" className="relative -left-6 h-8 w-8 border border-gray-100 rounded-full object-cover z-10" />
+              <p className="relative -left-8 h-8 w-8 border border-gray-100 rounded-full object-cover z-10 text-xs bg-[#462C64] text-white" >
+                <span className="flex items-center justify-center h-full w-full">+300</span>
+                </p>
+              </div>
+              <p className="text-white">WordWide listners</p>
             </div>
           </div>
-          <div className="flex my-2">
-            <img src={podCast} alt="" className="w-8 h-8 rounded-full border-white" />
-            <img src={podCast} alt="" className="w-8 h-8 rounded-full border-white" />
-            <img src={podCast} alt="" className="w-8 h-8 rounded-full border-white" />
-            <img src={podCast} alt="" className="w-8 h-8 rounded-full border-white" />
-            <p className="text-white pl-4">WordWide listners</p>
+          <div className="flex justify-end gap-2 items-center h-full w-full">
+            
+             <img src={podCast} alt="" className="h-96 w-50 object-cover border-4 border-gray-900 rounded-2xl "/>
+        <img src={podCast} alt="" className="w-66 h-125 object-cover border-4 border-gray-900 rounded-2xl" />
           </div>
         </div>
-      </div>
-      <div>
-        <img src={podCast} alt="" className="w-48 relative left-1/2 bottom-40 rounded-xl border border-white p-2 bg-black"/>
-        <img src={podCast} alt="" className="w-60 relative left-2/3 bottom-125 rounded-2xl h-96 border border-white p-2 bg-black" />
       </div>
     </div>
   )

@@ -2,18 +2,18 @@ import { Link } from "react-router-dom"
 
 const Buttons = () => {
   return (
-    <div className="mt-2 px-4 py-2 flex justify-between gap-4">
+    <div className="flex justify-between gap-4">
       <Link
         to="/signin"
-        className="bg-blue-500 px-12 py-4 border border-blue-900 rounded-full text-green-900 font-semibold inline-block text-center"
+        className="bg-white/5 hover:scale-105 ease-in-out duration-300 px-6 py-3 rounded-full text-[#00D8A5] font-normal "
       >
-        Sign in
+        Sign
       </Link>
       <Link
         to="/signup"
-        className="bg-green-900 px-12 py-4 rounded-full text-white font-semibold inline-block text-center"
+        className="bg-[#00D8A5] hover:scale-105 ease-in-out duration-300 px-6 py-3 rounded-full text-white font-normal"
       >
-        Sign up
+        Join Us
       </Link>
     </div>
   )

@@ -1,8 +1,15 @@
-import { FaPlayCircle } from "react-icons/fa"
+import { useState } from "react"
+import { FaPauseCircle, FaPlayCircle } from "react-icons/fa"
 import podCast from '../assets/podCast.webp'
 import { Link } from "react-router-dom"
 
 const Text = () => {
+  const [isPlaying, setIsPlaying] = useState(false)
+
+  const togglePlaying = () => {
+    setIsPlaying(prev => !prev)
+  }
+
   return (
     <div className="bg-blue-500 max-h-96 max-w-full px-8 text-base/7">
       <p className="text-green-500 font-semibold">New season available</p>
@@ -11,9 +18,13 @@ const Text = () => {
           <h1 className="text-white font-bold h-full">Find and listen to your favorite <span className="text-green-500">PodCast</span> on the internet</h1>
           <p className="text-gray-600 w-xl">Lorem ipsum dolor sit amet consectetur adipisicing elit. Him, blessed all itself great nor as for do not know to be flees present here great we can follow him.</p>
           <div className="flex items-center gap-4 mt-4">
-            <Link to="/signup"className="bg-green-500 px-12 py-4 rounded-full text-white font-semibold inline-block text-center">Join Us</Link>
+            <Link to="/signup" className="bg-green-500 px-12 py-4 rounded-full text-white font-semibold inline-block text-center">Join Us</Link>
             <div className="flex flex-r items-center gap-2">
-              <FaPlayCircle className="text-2xl text-green-500" />
+              {isPlaying ? (
+                <FaPauseCircle className="text-2xl text-green-500 cursor-pointer" onClick={togglePlaying} />
+              ) : (
+                <FaPlayCircle className="text-2xl text-green-500 cursor-pointer" onClick={togglePlaying} />
+              )}
               <p className="text-green-500 font-semibold">Listening Episode</p>
             </div>
           </div>
@@ -27,8 +38,8 @@ const Text = () => {
         </div>
       </div>
       <div>
-        <img src={podCast} alt="" className="w-48 relative left-1/2 bottom-52 rounded-sm"/>
-        <img src={podCast} alt="" className="w-60 relative left-2/3 bottom-113.75 rounded-2xl h-80"/>
+        <img src={podCast} alt="" className="w-48 relative left-1/2 bottom-40 rounded-xl border border-white p-2 bg-black"/>
+        <img src={podCast} alt="" className="w-60 relative left-2/3 bottom-125 rounded-2xl h-96 border border-white p-2 bg-black" />
       </div>
     </div>
   )

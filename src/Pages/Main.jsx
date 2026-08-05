@@ -4,8 +4,7 @@ import Videos from '../Component/Videos'
 import Share from '../Component/Share'  
 import Others from '../Component/Others'
 import Form from '../Component/Form'
-import Footer from '../Component/Footer'
-import Rights from '../Component/Rights'
+
 const Routers = () => {
   return (
 
@@ -17,8 +16,6 @@ const Routers = () => {
             <Share />
             <Others />
             <Form />
-            <Footer />
-            <Rights />
           </div>
           </>
   )

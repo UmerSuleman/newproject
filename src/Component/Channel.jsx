@@ -26,38 +26,104 @@ const Channel = () => {
           image: sidebiew,
           flag:'25 min',
           description: 'How to get started with desktop development',
-        }
+        },
+        {
+          id: 5,
+          image: sidebiew,
+          flag:'25 min',
+          description: 'How to get started with desktop development',
+        },
+        {
+          id: 6,
+          image: sidebiew,
+          flag:'25 min',
+          description: 'How to get started with desktop development',
+        },
+        {
+          id: 7,
+          image: sidebiew,
+          flag:'25 min',
+          description: 'How to get started with desktop development',
+        },
+        {
+          id: 8,
+          image: sidebiew,
+          flag:'25 min',
+          description: 'How to get started with desktop development',
+        },
+        {
+          id: 9,
+          image: sidebiew,
+          flag:'25 min',
+          description: 'How to get started with desktop development',
+        },
+        {
+          id: 10,
+          image: sidebiew,
+          flag:'25 min',
+          description: 'How to get started with desktop development',
+        },
+        {
+          id: 11,
+          image: sidebiew,
+          flag:'25 min',
+          description: 'How to get started with desktop development',
+        },
+        {
+          id: 12,
+          image: sidebiew,
+          flag:'25 min',
+          description: 'How to get started with desktop development',
+        },
+        {
+          id: 13,
+          image: sidebiew,
+          flag:'25 min',
+          description: 'How to get started with desktop development',
+        },
+        {
+          id: 14,
+          image: sidebiew,
+          flag:'25 min',
+          description: 'How to get started with desktop development',
+        },
+        {
+          id: 15,
+          image: sidebiew,
+          flag:'25 min',
+          description: 'How to get started with desktop development',
+        },
+        {
+          id: 16,
+          image: sidebiew,
+          flag:'25 min',
+          description: 'How to get started with desktop development',
+        },
       ]
   return (
-    <div className="h-screen mx-auto bg-[#111827] px-4 py-6 backdrop-blur-sm overflow-x-hidden">
+    <div className=" ml-auto bpr bg-[#111827] px-4 py-6 backdrop-blur-sm overflow-hidden">
       <div className="max-w-7xl mx-auto flex flex-col justify-between items-center">
-        <h1 className="text-4xl text-white text-center flex justify-center w-screen hover:text-green-950 ease-in-out duration-300 cursor-pointer">My Channel</h1>
-      <div className='flex w-full h-full justify-center gap-4 items-center overflow-hidden mt-10'>
-            {
-              images.map((item) => (
-                // <div key={item.id} className=''>
-                //   <div className='h-52'>
-                //   <img src={item.image} alt="Item" className='w-full aspect-square object-cover rounded-2xl' />
-                //   </div>
-                //   </div>
-                <div key={item.id} className='flex flex-col h-64 w-80 overflow-hidden rounded-lg relative items-center'>
-                  <div>
-                    <p className='bg-[#00D8A5] text-white px-2 py-1 rounded-full absolute top-2 right-2'>{item.flag}</p>
-                  </div>
-                  <img src={item.image} className='w-full aspect-square object-cover rounded-2xl' />
-                  <div className='text-white relative bottom-34 bg-white/5 backdrop-blur-sm px-2 py-2'>
-                    <p className='pl-1.5'>{item.description}</p>
-                    <div className='flex items-center gap-2 mt-2 ml-1 border border-white/10 w-fit rounded-full px-1'>
-       <FaCirclePlay className='bg-[#00D8A5] text-white rounded-full w-4 h-4 items-center' />
-                    <p className='text-white '>Play Now</p>
-                    </div>
-                  </div>
-                  {/* <div className='w-36 h-10 border border-white/10 relative bottom-16 left-2 px-4 flex rounded-full'>
-                   
-                  </div> */}
-                </div>
-              ))
-            }
+        <h1 className="text-4xl text-white text-center flex justify-center w-screen cursor-pointer">My Channel</h1>
+      <div className='flex w-full h-full justify-center gap-4 items-center overflow-hidden mt-10 '>
+            <div className='grid grid-cols-4 grid-rows-4 gap-6'>
+      {
+        images.map((item) => (
+          <div key={item.id} className='flex flex-col h-64 w-80 overflow-hidden rounded-lg relative'>
+            <div>
+              <p className='bg-[#00D8A5] text-white px-2 py-1 rounded-full absolute top-2 right-2'>{item.flag}</p>
+            </div>
+            <img src={item.image} className='w-full aspect-square object-cover rounded-2xl' />
+            <div className='text-white relative bottom-37 bg-white/5 backdrop-blur-sm px-2 pt-2 gap-2'>
+              <p className='pl-1.5'>{item.description}</p>
+              <div className='flex items-center gap-2 mt-2 ml-1 border border-white/10 w-fit rounded-full px-1 mb-96s'>
+ <FaCirclePlay className='bg-[#00D8A5] text-white rounded-full w-4 h-4 items-center cursor-pointer' />
+              <p className='text-white '>Play Now</p>
+              </div>
+            </div>   
+          </div>
+        ))
+      }
+            </div>
           </div>
       </div>
     </div>

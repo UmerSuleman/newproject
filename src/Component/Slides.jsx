@@ -32,17 +32,12 @@ const Slides = () => {
     <div className='flex w-full h-full justify-center gap-4 overflow-hidden'>
       {
         images.map((item) => (
-          // <div key={item.id} className=''>
-          //   <div className='h-52'>
-          //   <img src={item.image} alt="Item" className='w-full aspect-square object-cover rounded-2xl' />
-          //   </div>
-          //   </div>
           <div key={item.id} className='flex flex-col h-64 w-80 overflow-hidden rounded-lg relative'>
             <div>
               <p className='bg-[#00D8A5] text-white px-2 py-1 rounded-full absolute top-2 right-2'>{item.flag}</p>
             </div>
             <img src={item.image} className='w-full aspect-square object-cover rounded-2xl' />
-            <div className='text-white relative bottom-34 bg-white/5 backdrop-blur-sm px-2 py-2'>
+            <div className='text-white relative bottom-37 bg-white/5 backdrop-blur-sm px-2 py-2'>
               <p className='pl-1.5'>{item.description}</p>
               <div className='flex items-center gap-2 mt-2 ml-1 border border-white/10 w-fit rounded-full px-1'>
  <FaCirclePlay className='bg-[#00D8A5] text-white rounded-full w-4 h-4 items-center' />

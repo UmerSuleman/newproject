@@ -8,10 +8,7 @@ import Channel from "./Component/Channel"
 const Routers = () => {
   return (
     <Routes>
-      <Route
-        path="/"
-        element={<Main/>}
-      />
+      <Route path="/"element={<Main/>}/>
       <Route path="/channel" element={<Channel/>}/>
       <Route path="/signin" element={<Signin />} />
       <Route path="/signup" element={<Signup />} />

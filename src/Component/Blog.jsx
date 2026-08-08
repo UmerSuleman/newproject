@@ -15,7 +15,7 @@ const Blog = () => {
     <div className="h-full mx-auto bg-[#111827] px-4 py-6 backdrop-blur-sm overflow-x-hidden">
       <div className="max-w-7xl mx-auto flex flex-col justify-between items-center">
         <h1 className="text-4xl text-white text-center flex justify-center w-screen cursor-pointer mb-6">My Blog</h1>
-       <div className=" bg-white/5 backdrop-blur-sm">
+       <div>
                    <div className='max-w-7xl mx-auto py-10'>
                    <div className='grid grid-rows-2 gap-3 grid-cols-4 pt-10'>
                        {images.map((dynamic) => (

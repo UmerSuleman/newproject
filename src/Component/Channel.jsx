@@ -103,7 +103,7 @@ const Channel = () => {
   return (
     <div className=" ml-auto  bg-[#111827] px-4 py-6 backdrop-blur-sm overflow-hidden ">
       <div className="max-w-7xl mx-auto flex flex-col justify-between items-center">
-        <h1 className="text-4xl text-white text-center flex justify-center w-screen cursor-pointer">My Channel</h1>
+        <h1 className="text-4xl/20 text-white text-center flex justify-center w-screen cursor-pointer">My Channel</h1>
         <div className='flex w-full h-full justify-center  items-center overflow-hidden mt-10 px-9'>
           <div className='grid grid-cols-4 grid-rows-4 gap-6'>
             {
